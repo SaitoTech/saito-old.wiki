@@ -16,7 +16,8 @@ Standard configuration file format.
         "port":12101,
         "protocol":"https"
          },
-    "peers":[
+    "peers":
+    [
         {
         "host":"three.local",
         "port":12103,
