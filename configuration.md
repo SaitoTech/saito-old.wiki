@@ -7,13 +7,15 @@ Standard configuration file format.
         {
         "host":"this.host",
         "port":12101,
-        "publickey":""},
+        "publickey":""
+        },
+    {
+    "endpoint":
         {
-        "endpoint":
-            {
-            "host":"proxy.or.loadbalancer",
-            "port":12101,
-            "protocol":"https"},
+        "host":"proxy.or.loadbalancer",
+        "port":12101,
+        "protocol":"https"
+         },
     "peers":[
         {
         "host":"three.local",
